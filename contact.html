@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - MustangPro | Get Your Custom Quote Today</title>
+    <meta name="description" content="Contact MustangPro for custom quotes, technical support, and expert advice on 7th Generation Mustang parts. Serving Middle East and North America.">
+    <meta name="keywords" content="mustang parts quote, technical support, mustang specialists contact, S650 parts inquiry">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle fill='%23FFD700' cx='50' cy='50' r='50'/><text x='50' y='60' text-anchor='middle' fill='%23000' font-size='30' font-weight='bold'>M</text></svg>">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Mustang<span>Pro</span></a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" style="height: 60vh;">
+            <div class="hero-content">
+                <h1>Contact MustangPro</h1>
+                <p>Get expert advice, custom quotes, and professional support for your S650 Mustang project</p>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="section">
+            <h2>Get Your Custom Quote</h2>
+            <p>Whether you're looking for specific parts, complete build packages, or technical advice, our experts are here to help. Fill out the form below and we'll get back to you within 24 hours.</p>
+            
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Include country code (e.g., +1, +971, +966)">
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Country/Region *</label>
+                    <select id="country" name="country" required>
+                        <option value="">Select your location</option>
+                        <optgroup label="North America">
+                            <option value="USA">United States</option>
+                            <option value="Canada">Canada</option>
+                            <option value="Mexico">Mexico</option>
+                        </optgroup>
+                        <optgroup label="Middle East">
+                            <option value="UAE">United Arab Emirates</option>
+                            <option value="Saudi Arabia">Saudi Arabia</option>
+                            <option value="Kuwait">Kuwait</option>
+                            <option value="Qatar">Qatar</option>
+                            <option value="Bahrain">Bahrain</option>
+                            <option value="Oman">Oman</option>
+                            <option value="Jordan">Jordan</option>
+                            <option value="Lebanon">Lebanon</option>
+                        </optgroup>
+                        <optgroup label="Other">
+                            <option value="Other">Other (Please specify in message)</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mustang-year">Your Mustang Details *</label>
+                    <select id="mustang-year" name="mustang-year" required>
+                        <option value="">Select your Mustang</option>
+                        <option value="2024-GT">2024 Mustang GT</option>
+                        <option value="2024-EcoBoost">2024 Mustang EcoBoost</option>
+                        <option value="2024-Dark-Horse">2024 Mustang Dark Horse</option>
+                        <option value="2025-GT">2025 Mustang GT</option>
+                        <option value="2025-EcoBoost">2025 Mustang EcoBoost</option>
+                        <option value="2025-Dark-Horse">2025 Mustang Dark Horse</option>
+                        <option value="Planning">Planning to purchase</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="inquiry-type">Type of Inquiry *</label>
+                    <select id="inquiry-type" name="inquiry-type" required>
+                        <option value="">Select inquiry type</option>
+                        <option value="Product Quote">Product Quote</option>
+                        <option value="Complete Build">Complete Build Package</option>
+                        <option value="Technical Support">Technical Support</option>
+                        <option value="Installation Help">Installation Help</option>
+                        <option value="Bulk Pricing">Bulk/Dealer Pricing</option>
+                        <option value="Partnership">Partnership Inquiry</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="products">Products of Interest</label>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.5rem; margin-top: 0.5rem;">
+                        <label style="display: flex; align-items: center; color: #ccc; font-weight: normal;">
+                            <input type="checkbox" name="products[]" value="Lighting" style="margin-right: 0.5rem;">
+                            Lighting Systems
+                        </label>
+                        <label style="display: flex; align-items: center; color: #ccc; font-weight: normal;">
+                            <input type="checkbox" name="products[]" value="Carbon-Fiber" style="margin-right: 0.5rem;">
+                            Carbon Fiber Parts
+                        </label>
+                        <label style="display: flex; align-items: center; color: #ccc; font-weight: normal;">
+                            <input type="checkbox" name="products[]" value="Suspension" style="margin-right: 0.5rem;">
+                            Suspension Systems
+                        </label>
+                        <label style="display: flex; align-items: center; color: #ccc; font-weight: normal;">
+                            <input type="checkbox" name="products[]" value="Exhaust" style="margin-right: 0.5rem;">
+                            Exhaust Systems
+                        </label>
+                        <label style="display: flex; align-items: center; color: #ccc; font-weight: normal;">
+                            <input type="checkbox" name="products[]" value="Body-Kits" style="margin-right: 0.5rem;">
+                            Body Kits & Aero
+                        </label>
+                        <label style="display: flex; align-items: center; color: #ccc; font-weight: normal;">
+                            <input type="checkbox" name="products[]" value="Electronics" style="margin-right: 0.5rem;">
+                            Electronics & Radar
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="budget">Budget Range (USD)</label>
+                    <select id="budget" name="budget">
+                        <option value="">Select budget range</option>
+                        <option value="Under-1000">Under $1,000</option>
+                        <option value="1000-2500">$1,000 - $2,500</option>
+                        <option value="2500-5000">$2,500 - $5,000</option>
+                        <option value="5000-10000">$5,000 - $10,000</option>
+                        <option value="10000-20000">$10,000 - $20,000</option>
+                        <option value="Over-20000">Over $20,000</option>
+                        <option value="Open">Open to recommendations</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="Please describe your project, specific parts you're looking for, or any questions you have. Include any special requirements or installation details."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label style="display: flex; align-items: center; color: #ccc; font-weight: normal;">
+                        <input type="checkbox" name="newsletter" value="yes" style="margin-right: 0.5rem;">
+                        Subscribe to our newsletter for new product updates and exclusive offers
+                    </label>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Inquiry</button>
+            </form>
+        </section>
+
+        <!-- Contact Information -->
+        <section class="section">
+            <h2>Other Ways to Reach Us</h2>
+            <div class="about-grid">
+                <div class="feature-card">
+                    <div class="icon">📧</div>
+                    <h3>Email Support</h3>
+                    <p>
+                        <strong>General Inquiries:</strong><br>
+                        info@mustangpro.com<br><br>
+                        <strong>Technical Support:</strong><br>
+                        tech@mustangpro.com<br><br>
+                        <strong>Sales & Quotes:</strong><br>
+                        sales@mustangpro.com
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">📞</div>
+                    <h3>Phone Support</h3>
+                    <p>
+                        <strong>North America:</strong><br>
+                        +1 (800) MUSTANG<br>
+                        Monday - Friday: 8AM - 6PM EST<br><br>
+                        <strong>Middle East:</strong><br>
+                        +971 (0)4 XXX-XXXX<br>
+                        Sunday - Thursday: 9AM - 6PM GST
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">💬</div>
+                    <h3>Live Chat</h3>
+                    <p>
+                        <strong>Website Chat:</strong><br>
+                        Available on our website<br>
+                        Monday - Friday during business hours<br><br>
+                        <strong>WhatsApp:</strong><br>
+                        +1 (XXX) XXX-XXXX (NA)<br>
+                        +971 (0)5X XXX-XXXX (ME)
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">⏰</div>
+                    <h3>Response Time</h3>
+                    <p>
+                        <strong>Quotes & Inquiries:</strong><br>
+                        Within 24 hours<br><br>
+                        <strong>Technical Support:</strong><br>
+                        Same business day<br><br>
+                        <strong>Order Status:</strong><br>
+                        Within 4 hours
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Regional Information -->
+        <section class="section" style="background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%); border-radius: 20px; margin: 2rem;">
+            <h2>Regional Services</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="icon">🇺🇸</div>
+                    <h3>North America</h3>
+                    <p>
+                        • Free shipping on orders over $500<br>
+                        • Expedited shipping available<br>
+                        • Local installer network<br>
+                        • USD pricing<br>
+                        • English support
+                    </p>
+                </div>
+
+                <div class="product-card">
+                    <div class="icon">🏜️</div>
+                    <h3>Middle East</h3>
+                    <p>
+                        • Regional shipping hubs<br>
+                        • Customs documentation support<br>
+                        • Local technical support<br>
+                        • Multiple currency options<br>
+                        • Arabic & English support
+                    </p>
+                </div>
+
+                <div class="product-card">
+                    <div class="icon">🌍</div>
+                    <h3>International</h3>
+                    <p>
+                        • Worldwide shipping available<br>
+                        • Secure packaging & tracking<br>
+                        • Customs support provided<br>
+                        • Competitive international rates<br>
+                        • English support
+                    </p>
+                </div>
+
+                <div class="product-card">
+                    <div class="icon">🏪</div>
+                    <h3>Dealer Program</h3>
+                    <p>
+                        • Wholesale pricing available<br>
+                        • Dealer support program<br>
+                        • Marketing materials provided<br>
+                        • Technical training available<br>
+                        • Partnership opportunities
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section">
+            <h2>Frequently Asked Questions</h2>
+            <div class="about-grid">
+                <div class="feature-card">
+                    <div class="icon">❓</div>
+                    <h3>Do you ship internationally?</h3>
+                    <p>Yes! We ship worldwide with special focus on Middle East and North American markets. Shipping costs and times vary by location.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">🔧</div>
+                    <h3>Do you provide installation support?</h3>
+                    <p>We provide detailed installation guides, video tutorials, and technical support. We can also recommend certified installers in your area.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">✅</div>
+                    <h3>Are parts guaranteed to fit?</h3>
+                    <p>Yes! All our parts are specifically designed for 7th Generation Mustang (S650) with guaranteed perfect fitment or your money back.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">📦</div>
+                    <h3>What's your return policy?</h3>
+                    <p>We offer 30-day returns on unused parts in original packaging. Custom or modified parts may have different return policies.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MustangPro</h3>
+                <p>Your premier destination for 7th Generation Ford Mustang performance parts and accessories.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p><a href="mailto:info@mustangpro.com">info@mustangpro.com</a></p>
+                <p><a href="tel:+1800MUSTANG">+1 (800) MUSTANG</a></p>
+                <p><a href="#contact-form">Request Quote</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Support</h3>
+                <p><a href="mailto:tech@mustangpro.com">Technical Support</a></p>
+                <p><a href="#faq">FAQ</a></p>
+                <p><a href="#regional">Shipping Info</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Markets</h3>
+                <p>🌍 Worldwide Shipping</p>
+                <p>🏜️ Middle East Specialists</p>
+                <p>🇺🇸 North America Focus</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 MustangPro. All rights reserved. | Premium 7th Generation Mustang Parts</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation active state
+        const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+        document.querySelectorAll('nav a').forEach(link => {
+            if (link.getAttribute('href') === currentPage) {
+                link.classList.add('active');
+            } else {
+                link.classList.remove('active');
+            }
+        });
+
+        // Form enhancement
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.querySelector('.contact-form');
+            const submitBtn = document.querySelector('.submit-btn');
+            
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Simple form validation feedback
+                    submitBtn.textContent = 'Sending...';
+                    submitBtn.disabled = true;
+                    
+                    // Simulate form submission
+                    setTimeout(() => {
+                        submitBtn.textContent = 'Message Sent!';
+                        submitBtn.style.background = 'linear-gradient(45deg, #28a745, #20c997)';
+                        
+                        setTimeout(() => {
+                            submitBtn.textContent = 'Send Inquiry';
+                            submitBtn.disabled = false;
+                            submitBtn.style.background = 'linear-gradient(45deg, #FFD700, #FF4500)';
+                            form.reset();
+                        }, 3000);
+                    }, 2000);
+                });
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
