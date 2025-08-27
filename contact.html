@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系我们 - 我的网站</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>我的网站</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">首页</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">关于我们</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="products.html" class="nav-link">产品</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link active">联系我们</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="page-content">
+            <div class="container">
+                <h1 class="page-title">联系我们</h1>
+                
+                <div class="page-text">
+                    <p>我们很高兴听到您的声音！无论您有任何问题、建议或者需要支持，都可以通过以下方式与我们取得联系。我们的专业团队将尽快回复您。</p>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">姓名 *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">邮箱 *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">电话</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">主题 *</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">留言内容 *</label>
+                            <textarea id="message" name="message" required placeholder="请详细描述您的问题或需求..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">发送留言</button>
+                    </form>
+                </div>
+
+                <div class="features-grid" style="margin-top: 4rem;">
+                    <div class="feature-card">
+                        <div class="feature-icon">📧</div>
+                        <h3>邮箱联系</h3>
+                        <p>发送邮件至</p>
+                        <p style="color: #667eea; font-weight: 600;">info@mywebsite.com</p>
+                        <p>我们将在24小时内回复您</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">📞</div>
+                        <h3>电话咨询</h3>
+                        <p>客服热线</p>
+                        <p style="color: #667eea; font-weight: 600;">+86 123-4567-8900</p>
+                        <p>工作时间: 周一至周五 9:00-18:00</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">📍</div>
+                        <h3>公司地址</h3>
+                        <p>中国上海市</p>
+                        <p style="color: #667eea; font-weight: 600;">某某区某某路123号</p>
+                        <p>欢迎预约参观访问</p>
+                    </div>
+                </div>
+
+                <div class="page-text" style="margin-top: 3rem;">
+                    <h2 style="text-align: center; margin-bottom: 2rem; color: #333;">常见问题</h2>
+                    
+                    <div style="max-width: 800px; margin: 0 auto;">
+                        <div style="margin-bottom: 2rem; padding: 1.5rem; background: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.08);">
+                            <h4 style="color: #333; margin-bottom: 1rem;">❓ 如何选择适合的产品？</h4>
+                            <p style="color: #666; line-height: 1.6;">我们的专业顾问可以根据您的具体需求为您推荐最适合的产品。请通过上述联系方式与我们沟通。</p>
+                        </div>
+
+                        <div style="margin-bottom: 2rem; padding: 1.5rem; background: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.08);">
+                            <h4 style="color: #333; margin-bottom: 1rem;">❓ 售后服务包含哪些内容？</h4>
+                            <p style="color: #666; line-height: 1.6;">我们提供全面的售后服务，包括技术支持、产品维护、定期更新和在线培训等。</p>
+                        </div>
+
+                        <div style="margin-bottom: 2rem; padding: 1.5rem; background: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.08);">
+                            <h4 style="color: #333; margin-bottom: 1rem;">❓ 是否提供定制化服务？</h4>
+                            <p style="color: #666; line-height: 1.6;">是的，我们可以根据您的特殊需求提供定制化解决方案。请联系我们详细讨论您的需求。</p>
+                        </div>
+
+                        <div style="padding: 1.5rem; background: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.08);">
+                            <h4 style="color: #333; margin-bottom: 1rem;">❓ 响应时间是多久？</h4>
+                            <p style="color: #666; line-height: 1.6;">普通咨询我们会在24小时内回复，紧急技术支持我们提供2小时内响应服务。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>我的网站</h3>
+                    <p>为您提供最优质的产品和服务</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="about.html">关于我们</a></li>
+                        <li><a href="products.html">产品</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系信息</h4>
+                    <p>邮箱: info@mywebsite.com</p>
+                    <p>电话: +86 123-4567-8900</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 我的网站. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 移动端菜单切换
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // 点击菜单项时关闭移动端菜单
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+
+        // 表单提交处理
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // 获取表单数据
+            const formData = new FormData(this);
+            const name = formData.get('name');
+            const email = formData.get('email');
+            const phone = formData.get('phone');
+            const subject = formData.get('subject');
+            const message = formData.get('message');
+
+            // 简单验证
+            if (!name || !email || !subject || !message) {
+                alert('请填写所有必填字段！');
+                return;
+            }
+
+            // 模拟发送成功
+            alert('感谢您的留言！我们将尽快回复您。');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

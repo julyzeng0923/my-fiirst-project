@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我们 - 我的网站</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>我的网站</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">首页</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link active">关于我们</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="products.html" class="nav-link">产品</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">联系我们</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="page-content">
+            <div class="container">
+                <h1 class="page-title">关于我们</h1>
+                
+                <div class="page-text">
+                    <p>欢迎来到我们的网站！我们是一个充满激情和创新精神的团队，致力于为用户提供最优质的产品和服务。</p>
+                    
+                    <p>自成立以来，我们始终坚持以用户为中心的理念，不断追求卓越，力求在每一个细节上都能超越用户的期望。我们相信，优秀的产品源于对品质的极致追求和对用户需求的深度理解。</p>
+                    
+                    <p>我们的团队由来自不同领域的专业人士组成，包括设计师、开发工程师、产品经理和市场专家。每个成员都怀着对事业的热爱，共同努力打造令人惊艳的产品体验。</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>我们的使命</h3>
+                        <p>通过创新的技术和卓越的服务，为用户创造价值，让技术真正服务于生活，让每个人都能享受到科技带来的便利。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👁️</div>
+                        <h3>我们的愿景</h3>
+                        <p>成为行业内最受尊敬的品牌，引领技术创新的潮流，为构建更美好的数字世界贡献我们的力量。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⭐</div>
+                        <h3>我们的价值观</h3>
+                        <p>诚信、创新、卓越、合作。我们坚持以诚待人，勇于创新突破，追求卓越品质，重视团队合作。</p>
+                    </div>
+                </div>
+
+                <div class="page-text" style="margin-top: 3rem;">
+                    <h2 style="text-align: center; margin-bottom: 2rem; color: #333;">我们的历程</h2>
+                    <p>从最初的小团队到今天的专业化公司，我们经历了无数个日日夜夜的奋斗。每一次挑战都让我们变得更加强大，每一次成功都激励我们继续前行。</p>
+                    
+                    <p>未来，我们将继续秉承初心，不断创新，为用户带来更多优质的产品和服务。我们相信，只要保持对品质的执着追求，就一定能够创造出更加辉煌的明天。</p>
+                    
+                    <p>感谢您选择我们，让我们一起携手前行，共创美好未来！</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>我的网站</h3>
+                    <p>为您提供最优质的产品和服务</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="about.html">关于我们</a></li>
+                        <li><a href="products.html">产品</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系信息</h4>
+                    <p>邮箱: info@mywebsite.com</p>
+                    <p>电话: +86 123-4567-8900</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 我的网站. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 移动端菜单切换
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // 点击菜单项时关闭移动端菜单
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+    </script>
+</body>
+</html>
